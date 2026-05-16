@@ -1,0 +1,267 @@
+.score-screen {
+  min-height: 100vh;
+  background: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.score-container {
+  max-width: 900px;
+  width: 100%;
+  animation: fadeIn 0.4s ease;
+}
+
+.score-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.score-header h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 0.5rem 0;
+  letter-spacing: -0.01em;
+}
+
+.subtitle {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.score-main {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.score-circle-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.score-circle {
+  width: 220px;
+  height: 220px;
+}
+
+.score-circle-progress {
+  transition: stroke-dasharray 1s ease;
+}
+
+.score-value {
+  position: absolute;
+  text-align: center;
+}
+
+.score-number {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1;
+  margin-bottom: 0.25rem;
+}
+
+.score-grade {
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1;
+  margin-bottom: 0.4rem;
+}
+
+.score-label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.feedback-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.feedback-card h3 {
+  color: var(--accent-primary);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 0.75rem 0;
+}
+
+.feedback-card p {
+  color: var(--text-primary);
+  line-height: 1.5;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.breakdown-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.breakdown-section h2 {
+  color: var(--text-primary);
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin: 0 0 1.25rem 0;
+}
+
+.breakdown-grid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.breakdown-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.6rem;
+}
+
+.breakdown-title {
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.breakdown-bar {
+  background: var(--bg-tertiary);
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 0.4rem;
+  border: 1px solid var(--border-primary);
+}
+
+.breakdown-fill {
+  height: 100%;
+  background: var(--accent-primary);
+  border-radius: 4px;
+  transition: width 0.8s ease;
+}
+
+.breakdown-value {
+  color: var(--accent-primary);
+  font-weight: 600;
+  font-size: 0.85rem;
+  text-align: right;
+}
+
+.project-summary {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-primary);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.project-summary h3 {
+  color: var(--text-primary);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+}
+
+.summary-content {
+  display: grid;
+  gap: 1rem;
+}
+
+.summary-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.65rem;
+  background: var(--bg-tertiary);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-primary);
+}
+
+.summary-item strong {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.summary-item span {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.summary-item span.capitalize {
+  text-transform: capitalize;
+}
+
+.score-actions {
+  text-align: center;
+}
+
+.restart-button {
+  background: var(--accent-primary);
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.875rem 2rem;
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.restart-button:hover {
+  background: var(--accent-hover);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .score-header h1 {
+    font-size: 2rem;
+  }
+
+  .score-main {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .score-circle {
+    width: 200px;
+    height: 200px;
+  }
+
+  .score-number {
+    font-size: 3rem;
+  }
+
+  .score-grade {
+    font-size: 1.5rem;
+  }
+
+  .feedback-card {
+    padding: 1.5rem;
+  }
+
+  .breakdown-section,
+  .project-summary {
+    padding: 1.5rem;
+  }
+
+  .restart-button {
+    width: 100%;
+    padding: 1rem 2rem;
+  }
+}
